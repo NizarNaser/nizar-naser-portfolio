@@ -1,7 +1,17 @@
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html, body {
+  background-color: #212428;
+}
+
+html[dir="rtl"] body,
+html[dir="rtl"] .font-titleFont,
+html[dir="rtl"] .font-bodyFont {
+  font-family: "Tajawal", "Poppins", sans-serif;
+}
 
 @layer components{
     .bannerIcon{
